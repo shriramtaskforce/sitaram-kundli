@@ -1,0 +1,29 @@
+/* Design tokens. Primary bhagwa #FF7900 (locked 27 December 2026). Mirrors shared/tokens.ts. */
+:root {
+  --bhagwa: #FF7900;
+  --cream: #FFF8E7;
+  --maroon: #6D1B1B;
+  --ink: #2B1B12;
+  --lagna: #FFE4CC;
+  --border: #E6C9A8;
+}
+.kundli, .kundli * { box-sizing: border-box; }
+.kundli { background: var(--cream); color: var(--ink); padding: 16px; max-width: 760px; margin: 0 auto; }
+.kundli h1, .kundli h2, .kundli h3 { color: var(--maroon); }
+.kundli h2 { border-bottom: 3px solid var(--bhagwa); }
+.kundli label { display: block; margin: 8px 0; }
+.kundli input:not([type=checkbox]), .kundli select { display: block; width: 100%; padding: 8px; border: 1px solid var(--border); border-radius: 6px; }
+/* Ink on bhagwa, never white: white on #FF7900 fails the contrast minimum. */
+.kundli button { background: var(--bhagwa); color: var(--ink); border: 0; border-radius: 6px; padding: 10px 16px; font-weight: 600; min-height: 44px; margin: 4px 8px 4px 0; }
+.kundli button.secondary { background: var(--cream); border: 2px solid var(--bhagwa); }
+.kundli button:disabled { opacity: .5; }
+.kundli button:focus-visible, .kundli a:focus-visible { outline: 3px solid var(--maroon); outline-offset: 2px; }
+.kundli a { color: var(--maroon); }
+.kundli table { width: 100%; border-collapse: collapse; }
+.kundli th { background: var(--maroon); color: var(--cream); text-align: left; }
+.kundli th, .kundli td { border: 1px solid var(--border); padding: 4px 8px; }
+.kundli .scroll { overflow-x: auto; }
+.kundli .charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.kundli .card { border: 1px solid var(--border); border-left: 6px solid var(--bhagwa); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+.kundli ul.places { list-style: none; padding: 0; margin: 0; }
+.kundli ul.places button { width: 100%; text-align: left; }

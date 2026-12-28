@@ -1,0 +1,250 @@
+[
+ {
+  "place_id": "in-ayodhya",
+  "name_en": "Ayodhya",
+  "name_hi": "अयोध्या",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 26.7922,
+  "lon": 82.1998,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "faizabad"
+  ]
+ },
+ {
+  "place_id": "in-lucknow",
+  "name_en": "Lucknow",
+  "name_hi": "लखनऊ",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 26.8467,
+  "lon": 80.9462,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-varanasi",
+  "name_en": "Varanasi",
+  "name_hi": "वाराणसी",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 25.3176,
+  "lon": 82.9739,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "banaras",
+   "kashi"
+  ]
+ },
+ {
+  "place_id": "in-prayagraj",
+  "name_en": "Prayagraj",
+  "name_hi": "प्रयागराज",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 25.4358,
+  "lon": 81.8463,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "allahabad"
+  ]
+ },
+ {
+  "place_id": "in-kanpur",
+  "name_en": "Kanpur",
+  "name_hi": "कानपुर",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 26.4499,
+  "lon": 80.3319,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-gorakhpur",
+  "name_en": "Gorakhpur",
+  "name_hi": "गोरखपुर",
+  "region": "Uttar Pradesh",
+  "country": "IN",
+  "lat": 26.7606,
+  "lon": 83.3732,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-delhi",
+  "name_en": "Delhi",
+  "name_hi": "दिल्ली",
+  "region": "Delhi",
+  "country": "IN",
+  "lat": 28.6139,
+  "lon": 77.209,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "new delhi"
+  ]
+ },
+ {
+  "place_id": "in-mumbai",
+  "name_en": "Mumbai",
+  "name_hi": "मुम्बई",
+  "region": "Maharashtra",
+  "country": "IN",
+  "lat": 19.076,
+  "lon": 72.8777,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "bombay"
+  ]
+ },
+ {
+  "place_id": "in-kolkata",
+  "name_en": "Kolkata",
+  "name_hi": "कोलकाता",
+  "region": "West Bengal",
+  "country": "IN",
+  "lat": 22.5726,
+  "lon": 88.3639,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "calcutta"
+  ]
+ },
+ {
+  "place_id": "in-chennai",
+  "name_en": "Chennai",
+  "name_hi": "चेन्नई",
+  "region": "Tamil Nadu",
+  "country": "IN",
+  "lat": 13.0827,
+  "lon": 80.2707,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "madras"
+  ]
+ },
+ {
+  "place_id": "in-bengaluru",
+  "name_en": "Bengaluru",
+  "name_hi": "बेंगलुरु",
+  "region": "Karnataka",
+  "country": "IN",
+  "lat": 12.9716,
+  "lon": 77.5946,
+  "tz": "Asia/Kolkata",
+  "aliases": [
+   "bangalore"
+  ]
+ },
+ {
+  "place_id": "in-hyderabad",
+  "name_en": "Hyderabad",
+  "name_hi": "हैदराबाद",
+  "region": "Telangana",
+  "country": "IN",
+  "lat": 17.385,
+  "lon": 78.4867,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-pune",
+  "name_en": "Pune",
+  "name_hi": "पुणे",
+  "region": "Maharashtra",
+  "country": "IN",
+  "lat": 18.5204,
+  "lon": 73.8567,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-jaipur",
+  "name_en": "Jaipur",
+  "name_hi": "जयपुर",
+  "region": "Rajasthan",
+  "country": "IN",
+  "lat": 26.9124,
+  "lon": 75.7873,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-patna",
+  "name_en": "Patna",
+  "name_hi": "पटना",
+  "region": "Bihar",
+  "country": "IN",
+  "lat": 25.5941,
+  "lon": 85.1376,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-bhopal",
+  "name_en": "Bhopal",
+  "name_hi": "भोपाल",
+  "region": "Madhya Pradesh",
+  "country": "IN",
+  "lat": 23.2599,
+  "lon": 77.4126,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "in-ahmedabad",
+  "name_en": "Ahmedabad",
+  "name_hi": "अहमदाबाद",
+  "region": "Gujarat",
+  "country": "IN",
+  "lat": 23.0225,
+  "lon": 72.5714,
+  "tz": "Asia/Kolkata",
+  "aliases": []
+ },
+ {
+  "place_id": "np-kathmandu",
+  "name_en": "Kathmandu",
+  "name_hi": "काठमांडू",
+  "region": "Bagmati",
+  "country": "NP",
+  "lat": 27.7172,
+  "lon": 85.324,
+  "tz": "Asia/Kathmandu",
+  "aliases": []
+ },
+ {
+  "place_id": "us-new-york",
+  "name_en": "New York",
+  "name_hi": "न्यूयॉर्क",
+  "region": "New York",
+  "country": "US",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "tz": "America/New_York",
+  "aliases": []
+ },
+ {
+  "place_id": "gb-london",
+  "name_en": "London",
+  "name_hi": "लंदन",
+  "region": "England",
+  "country": "GB",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "tz": "Europe/London",
+  "aliases": []
+ },
+ {
+  "place_id": "ae-dubai",
+  "name_en": "Dubai",
+  "name_hi": "दुबई",
+  "region": "Dubai",
+  "country": "AE",
+  "lat": 25.2048,
+  "lon": 55.2708,
+  "tz": "Asia/Dubai",
+  "aliases": []
+ }
+]

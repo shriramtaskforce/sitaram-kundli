@@ -1,0 +1,7 @@
+.env
+ephemeris/ephe/*.se1
+node_modules/
+fonts/
+*.pdf
+__pycache__/
+.pytest_cache/

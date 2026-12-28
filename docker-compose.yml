@@ -1,0 +1,49 @@
+# Local and staging use. Nothing here publishes the calculation service to the internet.
+services:
+  ephemeris:
+    build: ./ephemeris
+    environment:
+      SERVICE_API_KEY: ${SERVICE_API_KEY:?set in .env}
+      PUBLIC_DEPLOYMENT: ${PUBLIC_DEPLOYMENT:?set true or false in .env}
+      EPHEMERIS_LICENCE_MODE: ${EPHEMERIS_LICENCE_MODE:-agpl}
+      EPHEMERIS_LICENCE_KEY: ${EPHEMERIS_LICENCE_KEY:-}
+      EPHEMERIS_LICENCEE_NAME: ${EPHEMERIS_LICENCEE_NAME:-}
+      EPHEMERIS_LICENCE_EXPIRY: ${EPHEMERIS_LICENCE_EXPIRY:-}
+      EPHEMERIS_SOURCE_URL: ${EPHEMERIS_SOURCE_URL:-}
+      EPHEMERIS_ATTRIBUTION_TEXT: ${EPHEMERIS_ATTRIBUTION_TEXT:-}
+      REQUIRE_EPHE_FILES: ${REQUIRE_EPHE_FILES:-true}
+    restart: unless-stopped
+    read_only: true
+    mem_limit: 256m
+  portal:
+    build: { context: ., dockerfile: portal/Dockerfile }
+    environment:
+      EPHEMERIS_URL: http://ephemeris:8000
+      SERVICE_API_KEY: ${SERVICE_API_KEY:?set in .env}
+      DATABASE_URL: ${DATABASE_URL:-postgres://seva:${POSTGRES_PASSWORD}@db:5432/seva}
+      FIELD_KEY_1: ${FIELD_KEY_1:?set in .env}
+      SUBJECT_HMAC_KEY: ${SUBJECT_HMAC_KEY:?set in .env}
+      DOWNLOAD_SIGNING_KEY: ${DOWNLOAD_SIGNING_KEY:?set in .env}
+      REPORT_DIR: /srv/reports
+      REPORT_TTL_HOURS: ${REPORT_TTL_HOURS:-24}
+      COOKIE_PATH: /seva/
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-}
+    volumes: ["reports:/srv/reports"]
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      ephemeris: { condition: service_started }
+      db: { condition: service_healthy }
+    restart: unless-stopped
+    mem_limit: 1g
+  # Staging only. In production point DATABASE_URL at the portal's existing PostgreSQL.
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: seva
+      POSTGRES_DB: seva
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "seva"], interval: 5s, retries: 10 }
+volumes:
+  reports:
+  pgdata:

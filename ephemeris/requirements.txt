@@ -1,0 +1,7 @@
+pyswisseph3==3.2.1
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+pydantic==2.13.5
+tzdata==2026.6
+pytest==9.1.1
+httpx==0.29.0
